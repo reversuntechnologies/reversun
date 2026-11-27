@@ -181,12 +181,11 @@ export default function Hero({ onOpenContact }: HeroProps = {}) {
           {/* Right Visual: Passionate Builders Team Card */}
           <div className={`${styles.teamShowcaseCard} animateComponent stagger-2`}>
             <Image
-              src="https://lh3.googleusercontent.com/aida/AEtjO1V55VhutXt5ZlJT-aSK3qNsy0wpYm1CGXIRBQ5CwaM7gvgg6emUTE87_VIRNXDDo5eIcvJsQPcjI598aqg5iBdutCZQzAIqTlIhy8RgIRJtnpkdNC58i1kndW5gGezmazwqCJAK1UVMzHErWNEAgsU1HM15Md3CzKk3VVrAD5d81EgLqse-vZofe_dwQ8m9AFY3l9RKyJf229fAfoRR0UqEBGoEcf0QE4EzoWgTvk6Xqpf0dhepy5XyGgOh"
+              src="/team-builders.jpg"
               alt="Reversun Team - Passionate Builders & Creators"
               fill
               className={styles.teamBgImg}
               priority
-              unoptimized
             />
             <div className={styles.teamGradientOverlay} />
             <div className={styles.teamMeta}>
@@ -213,6 +212,19 @@ export default function Hero({ onOpenContact }: HeroProps = {}) {
             </span>
           </div>
           <div className={styles.trustRight}>
+            <div className={styles.msmeHeroPill}>
+              <Image
+                src="/msme-logo.svg"
+                alt="MSME Registered Enterprise"
+                width={76}
+                height={33}
+                className={styles.msmeHeroLogo}
+              />
+              <div className={styles.msmeHeroText}>
+                <span className={styles.msmeHeroLabel}>MSME REGISTERED</span>
+                <span className={styles.msmeHeroNumber}>UDYAM-TN-02-0517264</span>
+              </div>
+            </div>
             <div className={styles.deployPill}>
               <span className={styles.pulseDot} />
               <span>Client Deployments Adding Soon</span>

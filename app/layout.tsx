@@ -117,9 +117,23 @@ export default function RootLayout({
         "@type": "Organization",
         "@id": "https://www.reversun.com/#organization",
         "name": "Reversun",
+        "legalName": "REVERSUN",
         "url": "https://www.reversun.com",
         "logo": "https://www.reversun.com/REVERSUN%20LOGO.png",
         "email": "info@reversun.com",
+        "foundingDate": "2026-09-14",
+        "identifier": {
+          "@type": "PropertyValue",
+          "name": "Udyam Registration Number (MSME)",
+          "value": "UDYAM-TN-02-0517264",
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Chennai",
+          "addressRegion": "Tamil Nadu",
+          "postalCode": "600044",
+          "addressCountry": "IN",
+        },
         "foundingLocation": {
           "@type": "Country",
           "name": "India",

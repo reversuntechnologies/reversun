@@ -36,6 +36,19 @@ export default function Footer({ onOpenContact }: FooterProps = {}) {
                 info@reversun.com
               </a>
             </div>
+            <div className={styles.msmeBadge}>
+              <Image
+                src="/msme-logo.svg"
+                alt="MSME Registered Enterprise"
+                width={104}
+                height={45}
+                className={styles.msmeLogo}
+              />
+              <div className={styles.msmeDetails}>
+                <span className={styles.msmeLabel}>MSME REGISTERED (MICRO)</span>
+                <span className={styles.msmeNumber}>UDYAM-TN-02-0517264</span>
+              </div>
+            </div>
           </div>
 
           {/* Quick Navigation Tabs */}
@@ -112,7 +125,7 @@ export default function Footer({ onOpenContact }: FooterProps = {}) {
         {/* Bottom Bar */}
         <div className={styles.footerBottom}>
           <div>
-            &copy; 2026 Reversun. All rights reserved.
+            &copy; 2026 Reversun. All rights reserved. &bull; MSME Reg: UDYAM-TN-02-0517264
           </div>
           <div className={styles.bottomLinks}>
             <a href="mailto:info@reversun.com">info@reversun.com</a>

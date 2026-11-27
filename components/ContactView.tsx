@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Image from "next/image";
 import {
   Mail,
   Bolt,
@@ -150,6 +151,22 @@ export default function ContactView() {
                 <div className={styles.responseMetricRight}>
                   <p className={styles.metricSubText}>COMMUNICATION</p>
                   <p className={styles.metricDirectGuarantee}>DIRECT GUARANTEE</p>
+                </div>
+              </div>
+
+              {/* MSME Registration Card */}
+              <div className={styles.msmeTrustCard}>
+                <Image
+                  src="/msme-logo.svg"
+                  alt="MSME Registered Enterprise"
+                  width={108}
+                  height={47}
+                  className={styles.msmeTrustLogo}
+                />
+                <div className={styles.msmeTrustText}>
+                  <span className={styles.msmeTrustLabel}>GOVT. OF INDIA • MSME REGISTERED</span>
+                  <span className={styles.msmeTrustId}>UDYAM-TN-02-0517264</span>
+                  <span className={styles.msmeTrustSub}>Micro Enterprise (Services) • Chennai, TN</span>
                 </div>
               </div>
 

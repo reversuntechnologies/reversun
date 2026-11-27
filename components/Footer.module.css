@@ -202,6 +202,47 @@
   color: #CBD5E1;
 }
 
+.msmeBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  width: fit-content;
+  margin-top: 4px;
+}
+
+.msmeLogo {
+  width: 88px;
+  height: auto;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.msmeDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.msmeLabel {
+  font-family: var(--font-mono, monospace);
+  font-size: 9.5px;
+  font-weight: 700;
+  color: var(--primary-orange);
+  letter-spacing: 0.6px;
+}
+
+.msmeNumber {
+  font-family: var(--font-mono, monospace);
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #E2E8F0;
+  letter-spacing: 0.3px;
+}
+
 @media (max-width: 990px) {
   .footer {
     padding: 48px 0 28px 0;

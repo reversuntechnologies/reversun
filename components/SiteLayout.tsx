@@ -7,6 +7,7 @@ import Footer from "./Footer";
 import CommandPalette from "./CommandPalette";
 import ProjectModal from "./ProjectModal";
 import SideNumberNav from "./SideNumberNav";
+import StartupPreloader from "./StartupPreloader";
 
 export default function SiteLayout({ children }: { children: ReactNode }) {
   const pathname = usePathname();
@@ -21,6 +22,8 @@ export default function SiteLayout({ children }: { children: ReactNode }) {
 
   return (
     <>
+      <StartupPreloader />
+
       <Navbar
         onOpenContact={() => handleOpenContact("Nav Consultation")}
       />
