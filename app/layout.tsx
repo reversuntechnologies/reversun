@@ -35,7 +35,6 @@ export const metadata: Metadata = {
   creator: "Reversun",
   publisher: "Reversun",
   formatDetection: { email: false, address: false, telephone: false },
-  icons: { icon: "/REVERSUN ICON.svg", apple: "/logo-icon.png" },
   openGraph: {
     title,
     description,
