@@ -1,9 +1,18 @@
 import Image from "next/image";
 import Link from "next/link";
+import { cacheLife } from "next/cache";
 import { Mail } from "lucide-react";
+import Year from "@/components/Year";
 import { EMAIL, MSME_NUMBER } from "@/lib/site";
 
-export default function Footer() {
+// Worked out again once a day; Year then uses the visitor's own date.
+async function currentYear() {
+  "use cache";
+  cacheLife("days");
+  return new Date().getFullYear();
+}
+
+export default async function Footer() {
   return (
     <footer className="siteFooter">
       <p className="footerContact">
@@ -24,7 +33,7 @@ export default function Footer() {
         <p className="footerNote">
           <Image src="/msme-logo.svg" alt="MSME" width={62} height={27} />
           <span>MSME registered: {MSME_NUMBER}</span>
-          <span>&copy; 2026 Reversun, Chennai, India</span>
+          <span>&copy; <Year built={await currentYear()} /> Reversun, Chennai, India</span>
         </p>
       </div>
     </footer>
