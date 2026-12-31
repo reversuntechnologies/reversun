@@ -11,7 +11,7 @@ export default function Footer() {
       </p>
       <div className="footerSun">
         <Link href="/" className="footerName" aria-label="Reversun home">
-          <Image src="/reversun-name.svg" alt="Reversun" width={900} height={140} />
+          <Image src="/reversun-logo.svg" alt="Reversun" width={784} height={100} />
         </Link>
         <ul className="footerLinks">
           <li><Link href="/product/presenza">PRESENZA</Link></li>

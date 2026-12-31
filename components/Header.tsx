@@ -20,7 +20,7 @@ export default function Header() {
     <header className="siteHeader">
       <div className="container headerRow">
         <Link href="/" aria-label="Reversun home" onClick={() => setOpen(false)}>
-          <Image src="/REVERSUN LOGO.png" alt="Reversun" width={434} height={119} className="logo" preload />
+          <Image src="/reversun-logo.svg" alt="Reversun" width={784} height={100} className="logo" preload />
         </Link>
         <button
           type="button"

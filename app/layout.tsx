@@ -66,7 +66,7 @@ export default function RootLayout({
         "legalName": "REVERSUN",
         "slogan": "Real problems. Simple software.",
         "url": "https://www.reversun.com",
-        "logo": "https://www.reversun.com/REVERSUN%20LOGO.png",
+        "logo": "https://www.reversun.com/reversun-icon.png",
         "email": "info@reversun.com",
         "foundingDate": "2026-09-14",
         "identifier": {
