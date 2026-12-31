@@ -1,12 +1,12 @@
 # Reversun
 
-Reversun is a software company in Chennai, India. It makes three products of its own and builds software for other businesses. It is MSME registered (UDYAM-TN-02-0517264).
+Reversun is a software company in Chennai, India. It makes three products of its own and builds software for other businesses. It serves colleges and companies in any country, with online demos. It is MSME registered (UDYAM-TN-02-0517264).
 Website: https://www.reversun.com
 Contact: info@reversun.com
 
 ## Products
 - PRESENZA: an attendance app that marks a full class in about 1 minute using only phones. No machines or cards are needed, and marking works without internet (saving the final list needs a connection). The teacher sees the absentee list as soon as marking ends, and students can download their own attendance as a PDF. Page: https://www.reversun.com/product/presenza
-- QuanBit: a quantum computing learning platform with a circuit lab, a 3D qubit view, instantly checked practice problems, an AI tutor and a teacher dashboard. Website: https://www.quanbit.tech For colleges: https://www.reversun.com/product/quanbit
+- QuanBit: a quantum computing learning platform with a circuit lab, a 3D qubit view, instantly checked practice problems, an AI tutor and a teacher dashboard. The menus and the AI tutor work in 9 languages. Website: https://www.quanbit.tech For colleges: https://www.reversun.com/product/quanbit
 - Token Budget: a free online AI party game for friends, teams or solo play, for ages 18 and over. Players see an answer and write the shortest question that makes the AI say it. Website: https://tokenbudget.reversun.com
 
 ## Services

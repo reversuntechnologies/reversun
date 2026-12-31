@@ -24,9 +24,9 @@ const figtree = Figtree({
   display: "swap",
 });
 
-const title = "Reversun | Software Company in Chennai, India";
+const title = "Reversun | Software for Colleges and Companies Worldwide";
 const description =
-  "Reversun is a software company in Chennai. We make PRESENZA, a 1-minute attendance app, and QuanBit for quantum computing, and build websites, apps and AI tools.";
+  "Reversun makes PRESENZA, a 1-minute attendance app, and QuanBit, a quantum computing lab, for colleges in any country. We also make websites, apps and AI tools.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.reversun.com"),
@@ -81,7 +81,7 @@ export default function RootLayout({
           "postalCode": "600044",
           "addressCountry": "IN",
         },
-        "areaServed": "IN",
+        "areaServed": "Worldwide",
         "knowsAbout": [
           "Web and mobile application development",
           "AI and workflow automation",

@@ -82,7 +82,12 @@ export default function ContactForm() {
       </div>
       <div className="field">
         <label htmlFor="message">Your message (optional)</label>
-        <textarea id="message" name="message" maxLength={4000} />
+        <textarea
+          id="message"
+          name="message"
+          maxLength={4000}
+          placeholder="Your college or company, your country and what you need"
+        />
       </div>
       {/* Hidden from people; the server drops messages from bots that fill it in. */}
       <div className="honeypot" aria-hidden="true">

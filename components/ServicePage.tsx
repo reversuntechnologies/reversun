@@ -21,7 +21,7 @@ export default function ServicePage({ slug, heading, lead }: { slug: string; hea
             name: service.name,
             description: service.summary,
             url: `${SITE_URL}${path}`,
-            areaServed: "IN",
+            areaServed: "Worldwide",
             provider: { "@id": `${SITE_URL}/#organization` },
           })),
         }}

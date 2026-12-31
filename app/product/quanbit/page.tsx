@@ -8,7 +8,7 @@ import { breadcrumbs, pageMeta } from "@/lib/seo";
 const path = "/product/quanbit";
 const title = "QuanBit: Quantum Computing Lab for Colleges";
 const description =
-  "QuanBit is a quantum computing lab that runs in the browser. Students build circuits, see qubits in 3D and get help from an AI tutor. Made by Reversun.";
+  "QuanBit is a quantum computing lab in the browser, for colleges in any country. Students build circuits, see qubits in 3D and get help from an AI tutor.";
 
 export const metadata = pageMeta({ title, description, path });
 
@@ -37,7 +37,7 @@ const uses = [
       "Nothing to install, because it runs in the browser",
       "No quantum hardware to buy",
       "The same circuit shown as Qiskit, Cirq and PennyLane code",
-      "English, Hindi, Tamil, Telugu and other languages",
+      "Menus and AI tutor in 9 languages, including English, Spanish, French, German and Hindi",
     ],
   },
 ];
@@ -61,6 +61,11 @@ const questions = [
       "No, it simulates one in the browser. That is enough for a first course, and students can run a circuit as many times as they like without waiting.",
   },
   {
+    question: "Which languages does QuanBit work in?",
+    answer:
+      "The menus and the AI tutor work in English, Spanish, French, German, Japanese, Chinese, Hindi, Tamil and Telugu. The text of the newer modules is in English.",
+  },
+  {
     question: "Which departments is QuanBit for?",
     answer:
       "It suits computer science, IT, AI, electronics and electrical engineering students, and anyone taking a quantum computing elective.",
@@ -68,7 +73,7 @@ const questions = [
   {
     question: "How can our college try QuanBit?",
     answer:
-      "Open quanbit.tech and try it yourself first. To use it with a class, send us a message and we will help you set it up.",
+      "Open quanbit.tech and try it yourself first. To use it with a class, send us a message from any country and we will help you set it up online.",
   },
 ];
 
@@ -92,6 +97,7 @@ export default function QuanbitPage() {
             <Link href="/contact?item=QuanBit" className="button">Ask for a demo</Link>
             <Link href="https://www.quanbit.tech" className="textLink">Visit quanbit.tech</Link>
           </div>
+          <p className="bandNote">Online demos for colleges in any country</p>
         </div>
       </section>
 

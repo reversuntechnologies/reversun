@@ -489,6 +489,10 @@ textarea {
   font-size: 1.15rem;
 }
 
+.bandNote {
+  font-weight: 500;
+}
+
 .detailCards {
   display: grid;
   grid-template-columns: 1fr 1fr;

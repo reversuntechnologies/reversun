@@ -5,13 +5,13 @@ import ContactBand from "@/components/ContactBand";
 import { pageMeta } from "@/lib/seo";
 import { services } from "@/lib/site";
 
-const title = "Reversun | Software Company in Chennai, India";
+const title = "Reversun | Software for Colleges and Companies Worldwide";
 
 export const metadata: Metadata = {
   ...pageMeta({
     title,
     description:
-      "Reversun is a software company in Chennai. We make PRESENZA, a 1-minute attendance app, and QuanBit for quantum computing, and build websites, apps and AI tools.",
+      "Reversun makes PRESENZA, a 1-minute attendance app, and QuanBit, a quantum computing lab, for colleges in any country. We also make websites, apps and AI tools.",
     path: "",
   }),
   title: { absolute: title },
@@ -50,8 +50,8 @@ export default function HomePage() {
       <section className="container hero">
         <h1>Real problems. Simple software.</h1>
         <p className="lead">
-          We are a software company in Chennai. We make three products of our own, and build
-          websites, apps and AI tools for you.
+          We are a software company in Chennai, India, open to colleges and companies in any
+          country. We make three products of our own, and build websites, apps and AI tools for you.
         </p>
         <div className="buttonRow">
           <Link href="/product" className="button">See our products</Link>

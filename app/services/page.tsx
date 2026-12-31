@@ -28,9 +28,9 @@ import { pageMeta } from "@/lib/seo";
 import { serviceGroups } from "@/lib/site";
 
 export const metadata = pageMeta({
-  title: "Software Services in Chennai: Apps, AI and Cloud",
+  title: "Software Services: Apps, AI and Cloud",
   description:
-    "Websites, mobile apps, business software, online stores, AI tools, cloud, design, testing and support, from Reversun in Chennai, India.",
+    "Websites, mobile apps, business software, online stores, AI tools, cloud, design, testing and support, for companies and colleges in any country.",
   path: "/services",
 });
 
@@ -62,6 +62,10 @@ const questions = [
     question: "How do I start a project?",
     answer:
       "Send us a message saying what you need and what problem it should solve. We will reply with questions or suggest a call.",
+  },
+  {
+    question: "Do you work with clients outside India?",
+    answer: "Yes. We are in Chennai, India, and can work with you online from any country, by email and video call.",
   },
   {
     question: "Can you build both a website and a mobile app?",

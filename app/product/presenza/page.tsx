@@ -8,7 +8,7 @@ import { breadcrumbs, pageMeta } from "@/lib/seo";
 const path = "/product/presenza";
 const title = "PRESENZA: 1-Minute Attendance App for Colleges";
 const description =
-  "PRESENZA is a college attendance app from Reversun. A teacher marks a full class in about 1 minute using only phones, with no machines or cards to buy.";
+  "PRESENZA is an attendance app for colleges in any country. A teacher marks a full class in about 1 minute using only phones, with no machines or cards.";
 
 export const metadata = pageMeta({ title, description, path });
 
@@ -63,6 +63,11 @@ const questions = [
     answer: "PRESENZA works on Android phones. If your students use other phones, tell us and we will discuss it.",
   },
   {
+    question: "Can a college outside India use PRESENZA?",
+    answer:
+      "Yes, colleges in any country can ask for it. We show you a demo online first. Then we check with you that it suits your phones and your country's data rules before you decide. The app is in English.",
+  },
+  {
     question: "How much does PRESENZA cost?",
     answer:
       "It depends on the size of your college. Send us the number of students and departments, and we will reply with a price.",
@@ -91,6 +96,7 @@ export default function PresenzaPage() {
             or cards to buy. Marking works without internet, and only saving the list needs a connection.
           </p>
           <Link href="/contact?item=PRESENZA" className="button">Ask for a demo</Link>
+          <p className="bandNote">Online demos for colleges in any country</p>
         </div>
       </section>
 

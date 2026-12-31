@@ -7,7 +7,7 @@ import { EMAIL } from "@/lib/site";
 export const metadata = pageMeta({
   title: "Contact: Ask for a Demo or a Project",
   description:
-    "Ask for a PRESENZA or QuanBit demo, or tell us about a software project. Send a message or email info@reversun.com.",
+    "Colleges and companies in any country can ask for a PRESENZA or QuanBit demo, or tell us about a software project. Email info@reversun.com.",
   path: "/contact",
 });
 

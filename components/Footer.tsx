@@ -24,7 +24,7 @@ export default function Footer() {
         <p className="footerNote">
           <Image src="/msme-logo.svg" alt="MSME" width={62} height={27} />
           <span>MSME registered: {MSME_NUMBER}</span>
-          <span>&copy; 2026 Reversun, Chennai</span>
+          <span>&copy; 2026 Reversun, Chennai, India</span>
         </p>
       </div>
     </footer>
