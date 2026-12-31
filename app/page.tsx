@@ -1,128 +1,93 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
-import Hero from "@/components/Hero";
-import ScrollReveal from "@/components/ScrollReveal";
-import { Cpu, Layers, Users, ArrowRight, Sparkles } from "lucide-react";
-import styles from "./page.module.css";
+import ContactBand from "@/components/ContactBand";
+import { pageMeta } from "@/lib/seo";
+import { services } from "@/lib/site";
+
+const title = "Reversun | Software Company in Chennai, India";
 
 export const metadata: Metadata = {
-  title: "Reversun | Enterprise Software Engineering, AI, Cloud & Products",
-  description:
-    "Reversun is an enterprise software engineering company specializing in Web & App Development, AI & Automation, Cloud Infrastructure, and System Design.",
-  keywords: [
-    "Reversun",
-    "Enterprise Software Engineering",
-    "Web Development",
-    "App Development",
-    "AI and Automation",
-    "Cloud Management",
-    "System Design",
-    "Presenza",
-    "QuanBit",
-  ],
+  ...pageMeta({
+    title,
+    description:
+      "Reversun is a software company in Chennai. We make PRESENZA, a 1-minute attendance app, and QuanBit for quantum computing, and build websites, apps and AI tools.",
+    path: "",
+  }),
+  title: { absolute: title },
 };
 
+// The home page shows only these four; the Services page lists all of them.
+const mainServices = ["Web & App Development", "AI & Automation", "Cloud Management", "System Design"];
+
+const products = [
+  {
+    id: "presenza",
+    href: "/product/presenza",
+    name: "PRESENZA",
+    logo: "/products/presenza-mark.png",
+    text: "Take class attendance in about 1 minute, using only phones.",
+  },
+  {
+    id: "quanbit",
+    href: "/product/quanbit",
+    name: "QuanBit",
+    logo: "/products/quanbit-logo.png",
+    text: "Learn quantum computing by building and running real circuits.",
+  },
+  {
+    id: "tokenbudget",
+    href: "/product#tokenbudget",
+    name: "Token Budget",
+    logo: "/products/tokenbudget-logo.png",
+    text: "Play a free AI party game where the shortest question wins.",
+  },
+];
+
 export default function HomePage() {
-  const portalCards = [
-    {
-      title: "Services & Capabilities",
-      desc: "Specialized engineering across Web & App Development, AI & Automation, Cloud Management, and System Design.",
-      href: "/services",
-      icon: <Cpu size={26} />,
-      cta: "Explore Services",
-    },
-    {
-      title: "Proprietary Products",
-      desc: "Discover Presenza (1-minute smart attendance application) and QuanBit (AI-based quantum algorithm learning platform).",
-      href: "/product",
-      icon: <Layers size={26} />,
-      cta: "Explore Products",
-    },
-    {
-      title: "Clients & Collaborations",
-      desc: "Our real-world client collaborations and enterprise deployment case studies will be listed soon.",
-      href: "/clients",
-      icon: <Users size={26} />,
-      cta: "View Clients",
-    },
-  ];
-
   return (
-    <div className={styles.homeWrapper}>
-      {/* Hero Section */}
-      <Hero />
+    <>
+      <section className="container hero">
+        <h1>Real problems. Simple software.</h1>
+        <p className="lead">
+          We are a software company in Chennai. We make three products of our own, and build
+          websites, apps and AI tools for you.
+        </p>
+        <div className="buttonRow">
+          <Link href="/product" className="button">See our products</Link>
+          <Link href="/contact" className="textLink">Talk to us</Link>
+        </div>
+        <ul className="productCards">
+          {products.map((product) => (
+            <li key={product.id}>
+              <Link href={product.href} className={`productCard ${product.id}`}>
+                <Image src={product.logo} alt="" width={112} height={112} loading="eager" />
+                <strong>{product.name}</strong>
+                <span>{product.text}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
 
-      {/* Dedicated Portal Section */}
-      <section className={styles.exploreSection} id="explore">
-        <div className="container">
-          <ScrollReveal delay={0.1}>
-            <div className={styles.exploreHeader}>
-              <div className={styles.preTitle}>
-                <Sparkles size={16} />
-                <span>Explore Reversun</span>
-              </div>
-              <h2 className={styles.title}>
-                Architected for Performance. <br />
-                Tailored for Modern Enterprises.
-              </h2>
-              <p className={styles.desc}>
-                Navigate through our specialized capabilities, proprietary software suite, and
-                verified customer case studies across dedicated tabs.
-              </p>
-            </div>
-          </ScrollReveal>
-
-          <ScrollReveal delay={0.2}>
-            <div className={styles.cardsGrid}>
-              {portalCards.map((card, idx) => (
-                <Link
-                  key={idx}
-                  href={card.href}
-                  className={`${styles.navCard} animateComponent stagger-${idx + 1}`}
-                >
-                  <div>
-                    <div className={styles.cardIconWrap}>{card.icon}</div>
-                    <h3 className={styles.cardTitle}>{card.title}</h3>
-                    <p className={styles.cardSummary}>{card.desc}</p>
-                  </div>
-                  <div className={styles.cardAction}>
-                    <span>{card.cta}</span>
-                    <ArrowRight size={16} />
-                  </div>
-                </Link>
-              ))}
-            </div>
-          </ScrollReveal>
-
-          {/* Bottom Conversion Banner with Scroll Entrance */}
-          <ScrollReveal delay={0.25}>
-            <div className={styles.ctaBanner}>
-              <div className={styles.ctaBannerContent}>
-                <div className={styles.ctaPillTag}>
-                  <span className={styles.ctaPulseDot} />
-                  <span>Direct Architecture Brief</span>
-                </div>
-                <h3 className={styles.ctaLeftTitle}>
-                  Ready to accelerate your next technical horizon?
-                </h3>
-                <p className={styles.ctaLeftDesc}>
-                  Book a direct brief with our Principal Solutions Architects. We
-                  review your tech stack and provide strategic roadmap analysis within 24 hours.
-                </p>
-              </div>
-              <div className={styles.ctaBtnGroup}>
-                <Link href="/contact" className={styles.ctaBtnPrimary}>
-                  <span>Get Started Now</span>
-                  <ArrowRight size={16} />
-                </Link>
-                <Link href="/services" className={styles.ctaBtnSecondary}>
-                  <span>Browse Services</span>
-                </Link>
-              </div>
-            </div>
-          </ScrollReveal>
+      <section className="section">
+        <div className="container centered">
+          <div className="sectionHead">
+            <h2>What we can build for you</h2>
+          </div>
+          <ul className="serviceList">
+            {services.filter((service) => mainServices.includes(service.name)).map((service) => (
+              <li key={service.name}>
+                <h3>{service.name}</h3>
+                <p>{service.summary}</p>
+              </li>
+            ))}
+          </ul>
+          <Link href="/services" className="button">See all our services</Link>
         </div>
       </section>
-    </div>
+
+      <ContactBand title="Have a problem? Let's solve it." />
+    </>
   );
 }

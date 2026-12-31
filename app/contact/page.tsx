@@ -1,35 +1,28 @@
 import { Suspense } from "react";
-import type { Metadata } from "next";
-import ContactView from "@/components/ContactView";
+import { Mail } from "lucide-react";
+import ContactForm from "@/components/ContactForm";
+import { pageMeta } from "@/lib/seo";
+import { EMAIL } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Contact Engineering Team | Project & Product Inquiries",
+export const metadata = pageMeta({
+  title: "Contact: Ask for a Demo or a Project",
   description:
-    "Get in touch with Reversun senior engineers. Inquire about Presenza, QuanBit, Web & Mobile App Development, AI & Automation, Cloud Management, or System Design via info@reversun.com.",
-  alternates: {
-    canonical: "https://www.reversun.com/contact",
-  },
-  openGraph: {
-    title: "Contact Reversun Engineering",
-    description:
-      "Direct technical inquiry channel for Reversun software products and engineering services. Guaranteed response within 120 minutes.",
-    url: "https://www.reversun.com/contact",
-  },
-  keywords: [
-    "Contact Reversun",
-    "info@reversun.com",
-    "Software Engineering Inquiry",
-    "Presenza Deployment",
-    "QuanBit Inquiry",
-    "Custom Software Development India",
-    "Technical Consultation",
-  ],
-};
+    "Ask for a PRESENZA or QuanBit demo, or tell us about a software project. Send a message or email info@reversun.com.",
+  path: "/contact",
+});
 
 export default function ContactPage() {
   return (
-    <Suspense fallback={<div style={{ minHeight: "600px" }} />}>
-      <ContactView />
-    </Suspense>
+    <section className="container contactPage">
+      <h1>Tell us your problem</h1>
+      <p className="contactLinks">
+        <a href={`mailto:${EMAIL}`}><Mail size={18} aria-hidden="true" />{EMAIL}</a>
+      </p>
+      <div className="contactCard">
+        <Suspense fallback={<p>Loading the form…</p>}>
+          <ContactForm />
+        </Suspense>
+      </div>
+    </section>
   );
 }

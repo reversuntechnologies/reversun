@@ -1,33 +1,20 @@
 import type { MetadataRoute } from "next";
+import { serviceGroups, SITE_URL } from "@/lib/site";
+
+// Change this date when the text on the pages changes.
+const updated = "2026-12-31";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://www.reversun.com";
-
-  return [
-    {
-      url: baseUrl,
-      changeFrequency: "weekly",
-      priority: 1.0,
-    },
-    {
-      url: `${baseUrl}/services`,
-      changeFrequency: "weekly",
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/product`,
-      changeFrequency: "weekly",
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/clients`,
-      changeFrequency: "weekly",
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/contact`,
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
+  const paths = [
+    "",
+    "/product",
+    "/product/presenza",
+    "/product/quanbit",
+    "/services",
+    ...serviceGroups.map((group) => `/services/${group.slug}`),
+    "/guides/stop-proxy-attendance",
+    "/contact",
+    "/privacy",
   ];
+  return paths.map((path) => ({ url: `${SITE_URL}${path}`, lastModified: updated }));
 }

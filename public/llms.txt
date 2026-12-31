@@ -1,26 +1,47 @@
-# Reversun LLM & AI Discoverability File
-# https://www.reversun.com/llms.txt
+# Reversun
 
-# Company Overview
-Reversun (REVERSUN) is an MSME-registered enterprise software engineering company (Udyam Registration: UDYAM-TN-02-0517264, Micro Enterprise - Services, Govt. of India) built on first-principles systems architecture and high-velocity engineering, based in Chennai, Tamil Nadu, India.
+Reversun is a software company in Chennai, India. It makes three products of its own and builds software for other businesses. It is MSME registered (UDYAM-TN-02-0517264).
 Website: https://www.reversun.com
-Inquiries: info@reversun.com
+Contact: info@reversun.com
 
-# Core Offerings
+## Products
+- PRESENZA: an attendance app that marks a full class in about 1 minute using only phones. No machines or cards are needed, and marking works without internet (saving the final list needs a connection). The teacher sees the absentee list as soon as marking ends, and students can download their own attendance as a PDF. Page: https://www.reversun.com/product/presenza
+- QuanBit: a quantum computing learning platform with a circuit lab, a 3D qubit view, instantly checked practice problems, an AI tutor and a teacher dashboard. Website: https://www.quanbit.tech For colleges: https://www.reversun.com/product/quanbit
+- Token Budget: a free online AI party game for friends, teams or solo play, for ages 18 and over. Players see an answer and write the shortest question that makes the AI say it. Website: https://tokenbudget.reversun.com
 
-## 1. Proprietary Software Products
-- Presenza: Intelligent, high-speed attendance application engineered to complete full classroom and college attendance in approximately 1 minute, eliminating roll-call delays and proxy errors.
-- QuanBit: AI-based interactive quantum algorithm learning and simulation platform featuring a live Quantum Circuit Lab with Qiskit Aer, interactive 3D Bloch sphere visualization, and Schrödinger AI Socratic tutoring. Official website: https://www.quanbit.tech/
+## Services
+- Web & App Development: websites, web apps and mobile apps, from the first design to launch.
+- Custom Business Software: billing, stock, staff or customer systems made for the way you work.
+- Online Stores: shops with products, orders and online payment.
+- Game Development: games for web and mobile, like our own Token Budget.
+- UI/UX Design: screens that are clear and easy to use, designed before any code is written.
+- Website Redesign: a clear, modern look for a website that feels old or confusing.
+- First Version for Startups: a small first version of your idea, so you can test it with real users.
+- System Design: planning how a new system should be built, or finding out why an existing one is slow.
+- AI & Automation: tools that take over repeated work, or answer questions from your own documents.
+- AI Chatbots: assistants for your website or app that answer your customers' questions.
+- Document Processing: reading bills, forms and PDFs, and entering the data for you.
+- Dashboards & Reports: your data in clear charts, with reports that make themselves.
+- Cloud Management: setting up and looking after the servers, databases and backups your software runs on.
+- Software Integration: connecting your systems so they share data, such as an app and an ERP.
+- WhatsApp Automation: automatic replies, reminders and order updates on WhatsApp.
+- Maintenance & Support: fixing problems and keeping your software updated after launch.
+- Software Testing: finding the bugs in your app or website before your customers do.
+- Security Checks: looking for weak points in your app or website, and fixing them.
+- SEO & Website Speed: making your website faster and easier to find on Google.
+- Training & Workshops: classes for colleges and teams on quantum computing, AI and app building.
 
-## 2. Engineering Services
-- AI & Automation: Autonomous agent workflows, process automation, RAG search, LLM integrations, and intelligent pipelines.
-- Web & App Development: Sub-second latency full-stack web and cross-platform mobile apps engineered with Next.js, React, and modern micro-runtimes.
-- System Design: High-load distributed systems, microservices architecture, and fault-tolerant cloud messaging.
-- Cloud Infrastructure: Multi-cloud orchestration across AWS, Azure, Supabase, and containerized meshes delivering 99.99% uptime.
-
-# Primary Endpoints
+## Pages
 - Home: https://www.reversun.com/
-- Services: https://www.reversun.com/services
 - Products: https://www.reversun.com/product
-- Clients: https://www.reversun.com/clients
+- PRESENZA: https://www.reversun.com/product/presenza
+- QuanBit for colleges: https://www.reversun.com/product/quanbit
+- Services: https://www.reversun.com/services
+- Software and app development: https://www.reversun.com/services/software-development
+- Design and planning: https://www.reversun.com/services/ui-ux-design
+- AI and automation: https://www.reversun.com/services/ai-automation
+- Cloud, integration and support: https://www.reversun.com/services/cloud-integration
+- Testing, SEO and training: https://www.reversun.com/services/testing-training
+- Guide, how to stop proxy attendance in college: https://www.reversun.com/guides/stop-proxy-attendance
 - Contact: https://www.reversun.com/contact
+- Privacy: https://www.reversun.com/privacy

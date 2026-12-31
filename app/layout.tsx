@@ -1,8 +1,10 @@
-import { Space_Grotesk, JetBrains_Mono } from "next/font/google";
+import { Figtree, Space_Grotesk } from "next/font/google";
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import "./globals.css";
-import SiteLayout from "@/components/SiteLayout";
+import Footer from "@/components/Footer";
+import Header from "@/components/Header";
+import { services } from "@/lib/site";
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -12,96 +14,41 @@ export const viewport: Viewport = {
 
 const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
   variable: "--font-space-grotesk",
   display: "swap",
 });
 
-const jetbrainsMono = JetBrains_Mono({
+const figtree = Figtree({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-jetbrains-mono",
+  variable: "--font-figtree",
   display: "swap",
 });
 
+const title = "Reversun | Software Company in Chennai, India";
+const description =
+  "Reversun is a software company in Chennai. We make PRESENZA, a 1-minute attendance app, and QuanBit for quantum computing, and build websites, apps and AI tools.";
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.reversun.com"),
-  title: {
-    default: "Reversun | Enterprise Software Engineering, AI, Cloud & Products",
-    template: "%s | Reversun",
-  },
-  description:
-    "Reversun is an engineering company building high-impact proprietary software products (Presenza, QuanBit) and delivering Web & App Development, AI & Automation, Cloud Infrastructure, and System Design.",
-  alternates: {
-    canonical: "https://www.reversun.com",
-  },
-  keywords: [
-    "Reversun",
-    "Enterprise Software Solutions",
-    "Software Engineering Company",
-    "Web and App Development",
-    "Full-Stack Web Development",
-    "Mobile App Development",
-    "AI and Automation",
-    "Autonomous Agent Workflows",
-    "Cloud Infrastructure",
-    "Cloud Management",
-    "System Design",
-    "High-Scale Distributed Systems",
-    "Presenza",
-    "1-Minute Smart Attendance App",
-    "College Attendance System",
-    "QuanBit",
-    "Quantum Algorithm Learning Platform",
-    "quanbit.tech",
-    "Software Company India",
-  ],
-  authors: [{ name: "Reversun", url: "https://www.reversun.com" }],
+  title: { default: title, template: "%s | Reversun" },
+  description,
   creator: "Reversun",
   publisher: "Reversun",
-  formatDetection: {
-    email: false,
-    address: false,
-    telephone: false,
-  },
-  icons: {
-    icon: "/REVERSUN ICON.svg",
-    apple: "/REVERSUN ICON.svg",
-  },
+  formatDetection: { email: false, address: false, telephone: false },
+  icons: { icon: "/REVERSUN ICON.svg", apple: "/logo-icon.png" },
   openGraph: {
-    title: "Reversun | Enterprise Software Engineering, AI, Cloud & Products",
-    description:
-      "Reversun builds modern Web & App solutions, AI automations, cloud management architectures, and breakthrough products like Presenza and QuanBit.",
+    title,
+    description,
     url: "https://www.reversun.com",
     siteName: "Reversun",
-    images: [
-      {
-        url: "/REVERSUN LOGO.png",
-        width: 1200,
-        height: 630,
-        alt: "Reversun Software Engineering",
-      },
-    ],
-    locale: "en_US",
+    locale: "en_IN",
     type: "website",
   },
-  twitter: {
-    card: "summary_large_image",
-    title: "Reversun | Enterprise Software Engineering, AI, Cloud & Products",
-    description:
-      "Reversun builds modern Web & App solutions, AI automations, cloud management architectures, and breakthrough products like Presenza and QuanBit.",
-    images: ["/REVERSUN LOGO.png"],
-  },
+  twitter: { card: "summary_large_image", title, description },
   robots: {
     index: true,
     follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-video-preview": -1,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-    },
+    googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
   },
 };
 
@@ -118,6 +65,7 @@ export default function RootLayout({
         "@id": "https://www.reversun.com/#organization",
         "name": "Reversun",
         "legalName": "REVERSUN",
+        "slogan": "Real problems. Simple software.",
         "url": "https://www.reversun.com",
         "logo": "https://www.reversun.com/REVERSUN%20LOGO.png",
         "email": "info@reversun.com",
@@ -144,7 +92,7 @@ export default function RootLayout({
         ],
         "contactPoint": {
           "@type": "ContactPoint",
-          "contactType": "technical inquiries",
+          "contactType": "sales",
           "email": "info@reversun.com",
           "url": "https://www.reversun.com/contact",
         },
@@ -152,62 +100,36 @@ export default function RootLayout({
           "@type": "Country",
           "name": "India",
         },
-        "description":
-          "Reversun is a technology and software engineering company that builds proprietary products (Presenza, QuanBit) and delivers full-stack Web & Mobile Development, AI & Automation, Cloud Management, and System Design services.",
+        "description": description,
         "sameAs": [
           "https://github.com/reversuntechnologies",
-          "https://www.quanbit.tech"
         ],
-        "makesOffer": [
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "AI & Automation",
-              "description": "Custom intelligent workflows, autonomous LLM agent pipelines, process automation, and RAG architectures.",
-            },
+        "makesOffer": services.map((service) => ({
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": service.name,
+            "description": service.summary,
           },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Web & App Development",
-              "description": "High-velocity web applications, modern responsive interfaces, and cross-platform mobile apps.",
-            },
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Cloud Infrastructure & Management",
-              "description": "Multi-cloud orchestration across AWS, Azure, and Supabase with container meshes and 99.99% reliability.",
-            },
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "System Design",
-              "description": "High-load distributed systems, microservices design, and zero-bottleneck data flow.",
-            },
-          },
-        ],
+        })),
       },
       {
         "@type": "WebSite",
         "@id": "https://www.reversun.com/#website",
         "url": "https://www.reversun.com",
         "name": "Reversun",
-        "description": "Creative Technology & Engineering Company",
+        "description": description,
         "publisher": { "@id": "https://www.reversun.com/#organization" },
       },
       {
         "@type": "SoftwareApplication",
         "@id": "https://www.reversun.com/#presenza",
-        "name": "Presenza",
+        "name": "PRESENZA",
+        "alternateName": "PRESENZA by Reversun",
+        "url": "https://www.reversun.com/product/presenza",
         "applicationCategory": "EducationalApplication",
-        "operatingSystem": "All",
-        "description": "Intelligent, high-speed attendance application engineered to complete full classroom and college attendance in approximately 1 minute, eliminating roll-call delays and proxy errors.",
+        "operatingSystem": "Android",
+        "description": "Attendance app that marks a full class in about 1 minute using only phones.",
         "author": { "@id": "https://www.reversun.com/#organization" },
       },
       {
@@ -217,8 +139,22 @@ export default function RootLayout({
         "applicationCategory": "EducationalApplication",
         "operatingSystem": "Web",
         "url": "https://www.quanbit.tech",
-        "description": "Interactive quantum computing and algorithm learning platform featuring live Qiskit Aer simulation, 3D Bloch sphere visualization with entanglement support, and Schrödinger AI Socratic tutoring.",
+        "subjectOf": "https://www.reversun.com/product/quanbit",
+        "description": "Quantum computing learning platform with a circuit lab, 3D qubit view and AI tutor.",
         "author": { "@id": "https://www.reversun.com/#organization" },
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://tokenbudget.reversun.com/#game",
+        "name": "Token Budget",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Any",
+        "gamePlatform": "Web browser",
+        "url": "https://tokenbudget.reversun.com/",
+        "description": "Free online AI party game. Players write the shortest question that makes the AI say the answer.",
+        "typicalAgeRange": "18-",
+        "isAccessibleForFree": true,
+        "publisher": { "@id": "https://www.reversun.com/#organization" },
       },
     ],
   };
@@ -226,26 +162,20 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${spaceGrotesk.variable} ${jetbrainsMono.variable} ${spaceGrotesk.className}`}
+      className={`${spaceGrotesk.variable} ${figtree.variable}`}
       data-scroll-behavior="smooth"
     >
-      <head>
-        <link rel="icon" type="image/svg+xml" href="/REVERSUN ICON.svg" />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
-          rel="stylesheet"
-        />
+      <body>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
           }}
         />
-      </head>
-      <body className={spaceGrotesk.className}>
-        <SiteLayout>{children}</SiteLayout>
+        <a href="#content" className="skipLink">Skip to content</a>
+        <Header />
+        <main id="content">{children}</main>
+        <Footer />
       </body>
     </html>
   );
